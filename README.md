@@ -58,8 +58,4 @@ Anime.js and Google Fonts require an internet connection. The page includes a ba
 
 The `img/` folder contains the artwork used by the page. The project uses PNG assets for the visible interface and also retains JPEG source variants for several images.
 
-## Suggested Commit Name
 
-```text
-feat: create interactive Black Clover birthday grimoire
-```
