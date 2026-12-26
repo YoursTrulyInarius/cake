@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#080808">
-    <title>Black Clover Birthday Magic</title>
+    <title>Hunter × Clover Birthday Magic</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@400;600;800&display=swap" rel="stylesheet">
@@ -12,93 +12,101 @@
 </head>
 <body>
     <main class="world">
-        <div class="aurora"></div>
-        <div class="magic-field" id="magicField"></div>
-        <div class="embers" id="embers"></div>
+        <div class="fusion-aura" aria-hidden="true"></div>
+        <div class="ambient-field" id="ambientField" aria-hidden="true"></div>
         <div class="burst-field" id="burstField"></div>
 
         <section class="scene">
-            <div class="magic-circle" aria-hidden="true">
-                <div class="rune"></div>
+            <div class="energy-bloom" aria-hidden="true">
+                <span class="aura-ring aura-ring-one"></span>
+                <span class="aura-ring aura-ring-two"></span>
+                <span class="aura-ring aura-ring-three"></span>
+                <span class="aura-core"></span>
             </div>
 
             <header class="title">
-                <div class="eyebrow">A magical birthday awaits</div>
-                <h1>BLACK <span>CLOVER</span></h1>
-                <div class="subtitle">HAPPY BIRTHDAY</div>
+                <div class="eyebrow">A hunter's birthday adventure</div>
+                <h1>HUNTER <span>× CLOVER</span></h1>
+                <div class="subtitle">A BIRTHDAY GRIMOIRE</div>
             </header>
 
-            <div class="grimoire" aria-label="Black Clover themed birthday cake">
+            <div class="grimoire" aria-label="Hunter x Clover themed birthday cake">
                 <div class="closed-grimoire" aria-hidden="true">
                     <div class="book-pages"></div>
                     <div class="book-cover">
                         <span class="cover-corner cover-corner-top"></span>
                         <span class="cover-corner cover-corner-bottom"></span>
-                        <span class="grimoire-clasp" aria-hidden="true"></span>
+                        <span class="grimoire-clasp"></span>
                         <div class="grimoire-seal">
                             <img src="img/5%20leaf.png" alt="">
                         </div>
                     </div>
                 </div>
-                <img class="grimoire-art" src="img/grimoire.png" alt="Open Black Clover grimoire">
+                <img class="grimoire-art" src="img/grimoire.png" alt="Open Hunter x Clover grimoire">
                 <div class="cake-wrap">
                     <div class="cake">
                         <div class="cake-core"></div>
+                        <div class="cake-aura"></div>
+                        <div class="cake-shine"></div>
+                        <div class="cake-ribbon"></div>
+                        <div class="cake-sparkles" aria-hidden="true"></div>
                         <div class="clover-emblem">
                             <img src="img/5%20leaf.png" alt="">
                         </div>
-                        <div class="cake-top"></div>
-                        <div class="cake-middle"></div>
-                        <div class="cake-bottom"></div>
+                        <div class="cake-top">
+                            <span class="cake-filling"></span>
+                            <div class="candles" id="candles">
+                                <div class="candle"><span class="flame"></span><span class="smoke"></span></div>
+                                <div class="candle"><span class="flame"></span><span class="smoke"></span></div>
+                                <div class="candle"><span class="flame"></span><span class="smoke"></span></div>
+                                <div class="candle"><span class="flame"></span><span class="smoke"></span></div>
+                                <div class="candle"><span class="flame"></span><span class="smoke"></span></div>
+                            </div>
+                        </div>
+                        <div class="cake-middle"><span class="cake-filling"></span></div>
+                        <div class="cake-bottom"><span class="cake-filling"></span></div>
                         <div class="cake-sigil">
                             <img src="img/5%20leaf.png" alt="">
-                        </div>
-                        <div class="candles" id="candles">
-                            <div class="candle"><span class="flame"></span><span class="smoke"></span></div>
-                            <div class="candle"><span class="flame"></span><span class="smoke"></span></div>
-                            <div class="candle"><span class="flame"></span><span class="smoke"></span></div>
-                            <div class="candle"><span class="flame"></span><span class="smoke"></span></div>
-                            <div class="candle"><span class="flame"></span><span class="smoke"></span></div>
                         </div>
                     </div>
                     <div class="plate"></div>
                 </div>
             </div>
 
-            <button class="btn open-grimoire" id="openGrimoire" type="button">Open Grimoire</button>
+            <button class="btn open-grimoire" id="openGrimoire" type="button">Open the Grimoire</button>
 
             <div class="controls">
                 <button class="btn" id="blowButton" type="button">Blow out the flames</button>
                 <button class="btn secondary" id="relightButton" type="button" disabled>Relight magic</button>
-                <button class="btn secondary" id="closeGrimoire" type="button" disabled>Close Grimoire</button>
+                <button class="btn secondary" id="closeGrimoire" type="button">Close Grimoire</button>
             </div>
 
         </section>
 
-        <div class="asset-deck" aria-label="Black Clover image collection">
-            <figure class="asset-card">
+        <div class="asset-deck" aria-label="Hunter x Hunter and Black Clover character collection">
+            <figure class="asset-card" data-faction="hunter">
+                <img src="img/gon%202d.png" alt="Gon in pixel art style">
+            </figure>
+            <figure class="asset-card" data-faction="hunter">
+                <img src="img/kill.png" alt="Killua in pixel art style">
+            </figure>
+            <figure class="asset-card" data-faction="hunter">
+                <img src="img/kurapika.png" alt="Kurapika in pixel art style">
+            </figure>
+            <figure class="asset-card" data-faction="hunter">
+                <img src="img/leorio.png" alt="Leorio in pixel art style">
+            </figure>
+            <figure class="asset-card" data-faction="hunter">
+                <img src="img/his.png" alt="Hisoka in pixel art style">
+            </figure>
+            <figure class="asset-card" data-faction="hunter">
+                <img src="img/ant%20king.png" alt="The Ant King in pixel art style">
+            </figure>
+            <figure class="asset-card" data-faction="clover">
                 <img src="img/asta.png" alt="Asta in pixel art style">
             </figure>
-            <figure class="asset-card">
+            <figure class="asset-card" data-faction="clover">
                 <img src="img/yuno.png" alt="Yuno in pixel art style">
-            </figure>
-            <figure class="asset-card">
-                <img src="img/grimoire.png" alt="Black Clover grimoire">
-            </figure>
-            <figure class="asset-card">
-                <img src="img/5%20leaf.png" alt="Five leaf clover">
-            </figure>
-            <figure class="asset-card">
-                <img src="img/4%20leaf.png" alt="Four leaf clover">
-            </figure>
-            <figure class="asset-card">
-                <img src="img/flower.png" alt="Black and red flower">
-            </figure>
-            <figure class="asset-card">
-                <img src="img/spicy.png" alt="Spicy pixel art bowl">
-            </figure>
-            <figure class="asset-card">
-                <img src="img/overgeared.png" alt="Armored pixel art character">
             </figure>
         </div>
 
@@ -118,17 +126,9 @@
             </div>
         </div>
 
-        <div class="wish party" id="party" role="dialog" aria-modal="true" aria-labelledby="partyTitle">
-            <div class="wish-card">
-                <div class="wish-mark"><span>✦</span></div>
-                <h2 id="partyTitle">THE <span>PARTY</span> BEGINS</h2>
-                <p>The grimoire is open, the cake has arrived, and the celebration is ready.</p>
-                <button class="btn" id="closeParty" type="button">Let's celebrate</button>
-            </div>
-        </div>
     </main>
 
-    <script src="https://cdn.jsdelivr.net/npm/animejs@3.2.2/lib/anime.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
     <script src="script.js"></script>
 </body>
 </html>
