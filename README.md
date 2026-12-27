@@ -1,5 +1,10 @@
 # Hunter × Clover Birthday Magic
 
+## A Special Note 
+
+This is a custom-made birthday experience, thoughtfully designed and created for someone special. Every detail, every animation, and every magical touch was put together with care to make this celebration one of a kind.
+Inspired by the worlds of *Hunter × Hunter* and *Black Clover*, this little project is more than just a birthday page — it's a personalized gift made with creativity, effort, and a little bit of magic.
+
 A cinematic, interactive birthday experience combining *Hunter × Hunter* and *Black Clover*. The project blends emerald Hunter energy, crimson Clover magic, gold accents, and violet effects with a magical grimoire, a redesigned cake, animated candles, character artwork, and a personalized birthday message.
 
 ## Features
